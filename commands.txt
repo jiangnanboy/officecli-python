@@ -1,0 +1,3 @@
+create output1.docx --title "我的滑板鞋"
+add output1.docx / --type paragraph --prop text="我的滑板鞋第一章"
+add output1.docx / --type paragraph --prop text="我的滑板鞋第二章"

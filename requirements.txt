@@ -1,0 +1,10 @@
+# Core dependencies (required)
+python-docx>=1.0.0
+openpyxl>=3.1.0
+python-pptx>=1.0.0
+lxml>=4.9.0
+Jinja2>=3.1.0
+click>=8.1.0
+
+# Optional: Watch server (real-time preview)
+# flask>=3.0.0
