@@ -2,6 +2,8 @@
 
 **OfficeCLI Python** 是一个命令行工具，用于创建、读取、修改和查询 Office 文档（`.docx`、`.xlsx`、`.pptx`）。
 
+README：[中文](README.md) | [English](README_EN.md)
+
 ## 功能特性
 
 - **多格式支持**：`.docx`（Word）、`.xlsx`（Excel）、`.pptx`（PowerPoint）

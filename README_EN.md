@@ -2,6 +2,8 @@
 
 **OfficeCLI Python** is a command-line interface (CLI) tool for creating, reading, modifying, and querying Office documents (`.docx`, `.xlsx`, `.pptx`). 
 
+README：[English](README_EN.md) | [中文](README.md)
+
 - **Multi-format support**: `.docx` (Word), `.xlsx` (Excel), `.pptx` (PowerPoint)
 - **CRUD operations**: Create, Read (view/get/query), Update (set/add/remove/move/swap), Delete
 - **Document node tree**: Navigate documents using CSS-like path selectors (e.g., `/slide[1]/shape[2]`)
